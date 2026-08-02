@@ -1,0 +1,6 @@
+{
+  "name": "VeloceX",
+  "description": "VeloceX - Cada Passo. Cada Velocidade. Contador de Passos, Velocímetro GPS, Mapas, Veículos em Tempo Real, Ranking e IA",
+  "requestFramePermissions": ["geolocation", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
